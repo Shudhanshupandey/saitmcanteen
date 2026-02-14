@@ -1,0 +1,42 @@
+--- Starting Backend Functional Tests (Native HTTP) ---
+
+1. Testing Signup...
+Status: 400 ⚠️ User with this mobile number already exists
+
+2. Testing Login...
+✅ Login Success
+Token cookie received
+
+3. Fetching Menu...
+✅ Fetched 16 menu items
+
+4. Creating Order...
+✅ Order Created Successfully! ID: ORD-MLKGDTK1-UCHYV
+Order Details: {
+  "id": "ORD-MLKGDTK1-UCHYV",
+  "studentDetails": {
+    "name": "Test User",
+    "mobile": "9999999999",
+    "rollNumber": "TEST12345"
+  },
+  "items": [
+    {
+      "menuItemId": "698b64e58d820687c323db40",
+      "name": "Chai",
+      "quantity": 1,
+      "price": 10,
+      "prepTime": 3
+    }
+  ],
+  "totalAmount": 10,
+  "status": "PENDING",
+  "paymentStatus": "PENDING",
+  "paymentMethod": "UPI",
+  "walletAmountUsed": 0,
+  "upiAmountUsed": 10,
+  "createdAt": "2026-02-13T05:34:41.397Z",
+  "updatedAt": "2026-02-13T05:34:41.397Z",
+  "estimatedReadyTime": "2026-02-13T05:37:41.376Z"
+}
+
+--- All Tests Passed ✅ ---
