@@ -1,0 +1,16 @@
+{
+    "buildCommand": "npm run build",
+    "outputDirectory": ".next",
+    "framework": "nextjs",
+    "regions": [
+        "sin1"
+    ],
+    "env": {
+        "GROQ_API_KEY": "@groq-api-key",
+        "GOOGLE_SHEETS_CREDENTIALS": "@google-sheets-credentials",
+        "SPREADSHEET_ID": "@spreadsheet-id",
+        "ADMIN_USERNAME": "@admin-username",
+        "ADMIN_PASSWORD": "@admin-password",
+        "JWT_SECRET": "@jwt-secret"
+    }
+}
