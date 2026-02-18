@@ -1,0 +1,36 @@
+{
+  "count": 10,
+  "sampleOrder": {
+    "_id": "698ec37df39ef796dced7011",
+    "orderId": "ORD-MLKI565O-HZHM1",
+    "userId": "507f1f77bcf86cd799439011",
+    "studentDetails": {
+      "name": "Test Student",
+      "mobile": "9876543210",
+      "rollNumber": "TEST001"
+    },
+    "items": [
+      {
+        "menuItemId": "ITEM001",
+        "name": "Test Setup Item",
+        "quantity": 1,
+        "price": 10,
+        "prepTime": 5
+      }
+    ],
+    "totalAmount": 10,
+    "status": "PENDING",
+    "paymentStatus": "PENDING",
+    "estimatedReadyAt": "2026-02-13T06:23:56.627Z",
+    "adminAdjustedTime": false,
+    "paymentMethod": "UPI",
+    "walletAmountUsed": 0,
+    "upiAmountUsed": 10,
+    "createdAt": "2026-02-13T06:23:57.053Z",
+    "updatedAt": "2026-02-13T06:23:57.053Z",
+    "__v": 0
+  },
+  "adminOrdersCount": 8,
+  "libOrdersCount": 10,
+  "error": null
+}
